@@ -31,30 +31,30 @@ def ejecutar_menu():
         elif opcion == "2":
             registros = operaciones.listar ()
             if registros :
-                print ("\ nID | Nombre | Nota ")
-                print (" ---------------------")
+                print("\ nID | Nombre | Nota ")
+                print(" ---------------------")
                 for est in registros :
-                    print (f"{est[0]:<3} {est[1]:<10} {est[2]:>4.1f}")
+                    print(f"{est[0]:<3} {est[1]:<10} {est[2]:>4.1f}")
             else :
-                print ("No hay estudiantes registrados.")
+                print("No hay estudiantes registrados.")
 
         elif opcion == "3":
             nombre = input ("Nombre del estudiante a actualizar : ")
             nueva = float (input("Nueva nota: "))
             operaciones.actualizar (nombre, nueva)
-            print (f"Nota de '{nombre}' actualizada.")
+            print(f"Nota de '{nombre}' actualizada.")
         
         elif opcion == "4":
             nombre = input ("Nombre del estudiante a eliminar : ")
             operaciones.eliminar (nombre)
-            print (f" Registro de '{nombre}' eliminado.")
+            print(f" Registro de '{nombre}' eliminado.")
 
         elif opcion == "5":
-            print ("Saliendo del programa .")
+            print("Saliendo del programa .")
             break
 
         else:
-            print ("Opción no válida. Intente de nuevo .")
+            print("Opción no válida. Intente de nuevo .")
 
 if __name__ == "__main__":
     ejecutar_menu()

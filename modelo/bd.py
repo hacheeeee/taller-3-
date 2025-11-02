@@ -7,7 +7,7 @@ RUTA_BD = Path("datos/estudiantes.db")
 
 def conectar ():
     """ Establece y devuelve la conexión con la base de datos ."""
-    RUTA_BD.parent.mkdir(existr_ok=True)
+    RUTA_BD.parent.mkdir(exist_ok=True)
     return sqlite3.connect(RUTA_BD)
 
 def crear_tabla():
