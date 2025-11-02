@@ -5,7 +5,7 @@ Define las operaciones CRUD sobre la base de datos .
 
 from modelo.bd import conectar
 
-def agregar_estudiante(nombre, nota)-> None: 
+def agregar(nombre: str, nota: float)-> None: 
     """ Agrega un nuevo estudiante a la base de datos ."""
 
     con = conectar()
